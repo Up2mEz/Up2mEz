@@ -105,6 +105,12 @@ class Tha:
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#13](https://github.com/Up2mEz/portfolio/pull/13) in [Up2mEz/portfolio](https://github.com/Up2mEz/portfolio)
+2. 💪 Opened PR [#13](https://github.com/Up2mEz/portfolio/pull/13) in [Up2mEz/portfolio](https://github.com/Up2mEz/portfolio)
+3. 🗣 Commented on [#7](https://github.com/Up2mEz/portfolio/pull/7#issuecomment-7944378149) in [Up2mEz/portfolio](https://github.com/Up2mEz/portfolio)
+4. 🎉 Merged PR [#12](https://github.com/Up2mEz/portfolio/pull/12) in [Up2mEz/portfolio](https://github.com/Up2mEz/portfolio)
+5. 💪 Opened PR [#12](https://github.com/Up2mEz/portfolio/pull/12) in [Up2mEz/portfolio](https://github.com/Up2mEz/portfolio)
+6. 🎉 Merged PR [#11](https://github.com/Up2mEz/portfolio/pull/11) in [Up2mEz/portfolio](https://github.com/Up2mEz/portfolio)
 <!--END_SECTION:activity-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2c5364,100:0f2027&section=footer" alt="footer" width="100%">
