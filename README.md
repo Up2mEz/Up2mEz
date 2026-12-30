@@ -14,13 +14,30 @@
 
 ## `whoami`
 
+<table>
+<tr>
+<td valign="middle">
+
 ```python
 class Tha:
-    studying   = "B.Sc. Artificial Intelligence Technology, KMITL (Year 3)"
-    interests  = ["LLM systems", "RAG", "model optimization", "computer vision", "OCR"]
-    looking_for = "an internship where I can learn from a team and keep practising"
-    languages  = {"Thai": "native", "English": "conversational"}
+    studying   = "B.Sc. AI Technology, KMITL (Year 3)"
+    interests  = ["LLM systems", "RAG",
+                  "model optimization",
+                  "computer vision", "OCR"]
+    looking_for = "an internship to learn from a team"
+    languages  = {"Thai": "native",
+                  "English": "conversational"}
 ```
+
+</td>
+<td align="center" width="340">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="portrait-dark.svg">
+    <img alt="dithered portrait" src="portrait-light.svg" width="300">
+  </picture>
+</td>
+</tr>
+</table>
 
 ผมเรียนด้าน AI และสนใจงานที่ใช้ Machine Learning กับ LLM เช่น RAG, การ serve โมเดล, OCR และ Computer Vision
 ตอนนี้กำลังมองหาที่ฝึกงานเพื่อเรียนรู้จากทีมและฝึกฝนต่อไปครับ
@@ -77,5 +94,17 @@ class Tha:
     </td>
   </tr>
 </table>
+
+## 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Up2mEz/Up2mEz/output/github-snake-dark.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Up2mEz/Up2mEz/output/github-snake.svg" width="100%">
+</picture>
+
+## ⚡ Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2c5364,100:0f2027&section=footer" alt="footer" width="100%">
