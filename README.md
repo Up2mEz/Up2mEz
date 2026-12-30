@@ -1,50 +1,81 @@
-<h1 align="center">สวัสดีครับ, I'm Thanakrit (Tha) 👋</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f2027,50:203a43,100:2c5364&text=Thanakrit%20Samoena&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=AI%20%2F%20ML%20student%20%C2%B7%20KMITL&descAlignY=58&descSize=18" alt="header" width="100%">
 
-<p align="center">
-  Year 3 student, B.Sc. Artificial Intelligence Technology, KMITL<br>
-  นักศึกษาชั้นปีที่ 3 สาขาเทคโนโลยีปัญญาประดิษฐ์ สจล.
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://portfolio-beta-mauve-29.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/thanakrit-samoena"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1200&color=5FD3BC&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Tha+%F0%9F%91%8B;LLM+systems+%C2%B7+RAG+%C2%B7+model+serving;Computer+vision+%C2%B7+OCR+%C2%B7+edge+AI;Always+learning+by+building)](https://github.com/Up2mEz)
 
-## About
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-beta-mauve-29.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thanakrit-samoena)
+![Profile views](https://komarev.com/ghpvc/?username=Up2mEz&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS)
 
-I study AI and enjoy building with machine learning and LLMs: retrieval, model serving, OCR and computer vision.
-I am looking for an internship where I can learn from a team and keep practising.
+</div>
+
+---
+
+## `whoami`
+
+```python
+class Tha:
+    studying   = "B.Sc. Artificial Intelligence Technology, KMITL (Year 3)"
+    interests  = ["LLM systems", "RAG", "model optimization", "computer vision", "OCR"]
+    looking_for = "an internship where I can learn from a team and keep practising"
+    languages  = {"Thai": "native", "English": "conversational"}
+```
 
 ผมเรียนด้าน AI และสนใจงานที่ใช้ Machine Learning กับ LLM เช่น RAG, การ serve โมเดล, OCR และ Computer Vision
 ตอนนี้กำลังมองหาที่ฝึกงานเพื่อเรียนรู้จากทีมและฝึกฝนต่อไปครับ
 
-## What I work with
+## 🛠 Tech stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,sklearn,opencv,fastapi,git,vscode,linux&perline=10" alt="skills">
+</p>
 
-**LLM systems:** RAG, LangGraph, vLLM, quantization, retrieval evaluation  
-**ML / CV / NLP:** knowledge distillation, YOLO, OCR, spaCy, NLTK
-
-## Selected projects
-
-| Project | What it is |
+| Area | Tools |
 |---|---|
-| [portfolio](https://github.com/Up2mEz/portfolio) | My portfolio website (Next.js / TypeScript) |
-| [Mango-Optimization](https://github.com/Up2mEz/Mango-Optimization) | Team project on LLM serving under hardware and memory limits |
-| [thai-prune](https://github.com/Up2mEz/thai-prune) | Team research on Thai OCR / VLM |
-| [Thai-call-center-ASR](https://github.com/Up2mEz/Thai-call-center-ASR) | Thai call-center speech recognition pipeline |
-| [NLP](https://github.com/Up2mEz/NLP) | Steam review sentiment analysis (TF-IDF, BiLSTM, topic modeling, NER) |
-| [ComVision](https://github.com/Up2mEz/ComVision) | Car parking guidance with YOLO, FastAPI and Streamlit |
+| **LLM systems** | RAG, LangGraph, vLLM, quantization, retrieval evaluation |
+| **ML / CV / NLP** | knowledge distillation, YOLO, OCR, spaCy, NLTK |
+| **Development** | FastAPI, Streamlit, Git, Jupyter Notebook |
 
-## Languages
+## 📌 Selected projects
 
-Thai (native), English (conversational)
+<table>
+  <tr>
+    <td width="50%">
+      <b><a href="https://github.com/Up2mEz/Mango-Optimization">Mango-Optimization</a></b><br>
+      Team project on LLM serving under hardware and memory limits.<br>
+      <sub><code>Python</code> · <code>vLLM</code> · <code>quantization</code></sub>
+    </td>
+    <td width="50%">
+      <b><a href="https://github.com/Up2mEz/thai-prune">thai-prune</a></b><br>
+      Team research on Thai OCR / VLM.<br>
+      <sub><code>Python</code> · <code>OCR</code> · <code>evaluation</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b><a href="https://github.com/Up2mEz/Thai-call-center-ASR">Thai-call-center-ASR</a></b><br>
+      Thai call-center speech recognition pipeline.<br>
+      <sub><code>Jupyter</code> · <code>ASR</code> · <code>NLP</code></sub>
+    </td>
+    <td>
+      <b><a href="https://github.com/Up2mEz/NLP">NLP</a></b><br>
+      Steam review sentiment analysis with TF-IDF, BiLSTM, topic modeling and NER.<br>
+      <sub><code>Jupyter</code> · <code>TensorFlow</code> · <code>spaCy</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b><a href="https://github.com/Up2mEz/ComVision">ComVision</a></b><br>
+      Car parking guidance with YOLO, FastAPI and Streamlit.<br>
+      <sub><code>Python</code> · <code>OpenCV</code> · <code>FastAPI</code></sub>
+    </td>
+    <td>
+      <b><a href="https://github.com/Up2mEz/portfolio">portfolio</a></b><br>
+      My portfolio website.<br>
+      <sub><code>Next.js</code> · <code>TypeScript</code></sub>
+    </td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2c5364,100:0f2027&section=footer" alt="footer" width="100%">
