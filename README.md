@@ -31,7 +31,10 @@ class Tha:
 
 </td>
 <td align="center" width="340">
-  <img src="profile.jpg" alt="Thanakrit" width="280">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="portrait-dark.svg">
+    <img alt="dithered portrait" src="portrait-light.svg" width="300">
+  </picture>
 </td>
 </tr>
 </table>
