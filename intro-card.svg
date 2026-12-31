@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="340" viewBox="0 0 500 340" role="img" aria-label="Thanakrit Samoena, AI student at KMITL">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2027"/><stop offset=".55" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5FD3BC"/><stop offset="1" stop-color="#7cc7ff"/></linearGradient>
+<filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="38"/></filter>
+<clipPath id="clip"><rect width="500" height="340" rx="22"/></clipPath>
+</defs>
+<style>
+text{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+.in{opacity:0;transform:translateY(8px);animation:in .7s ease-out forwards}
+@keyframes in{to{opacity:1;transform:none}}
+.glow{animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:.9}}
+@media (prefers-reduced-motion:reduce){.in{animation:none;opacity:1;transform:none}.glow{animation:none}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="500" height="340" fill="url(#bg)"/>
+<circle class="glow" cx="460" cy="30" r="90" fill="#5FD3BC" opacity=".6" filter="url(#blur)"/>
+<circle class="glow" cx="30" cy="340" r="80" fill="#7cc7ff" opacity=".4" filter="url(#blur)"/>
+</g>
+<rect x=".5" y=".5" width="499" height="339" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+<g class="in" style="animation-delay:.05s"><text x="36" y="56" class="mono" font-size="12" letter-spacing="3" fill="#5FD3BC">HELLO, I'M</text></g>
+<g class="in" style="animation-delay:.2s"><text x="36" y="104" font-size="44" font-weight="700" fill="#ffffff">Thanakrit <tspan fill="url(#acc)">Samoena</tspan></text></g>
+<g class="in" style="animation-delay:.35s"><text x="36" y="134" font-size="16" fill="#c9d6dc">AI / ML / LLM builder · Year 3 student</text></g>
+<g class="in" style="animation-delay:.5s"><rect x="36" y="156" width="56" height="3" rx="1.5" fill="url(#acc)"/></g>
+<g class="in" style="animation-delay:.6s">
+<circle cx="42" cy="188" r="4" fill="#5FD3BC"/><text x="58" y="193" font-size="15" fill="#e6eef2">B.Sc. Artificial Intelligence Technology · KMITL</text>
+<circle cx="42" cy="214" r="4" fill="#7cc7ff"/><text x="58" y="219" font-size="15" fill="#e6eef2">Thai · English</text>
+</g>
+<g class="in" style="animation-delay:0.75s"><rect x="36" y="250" width="107" height="28" rx="14" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="89.5" y="269" text-anchor="middle" font-size="13" fill="#d9f3ee">LLM systems</text></g>
+<g class="in" style="animation-delay:0.85s"><rect x="153" y="250" width="48" height="28" rx="14" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="177.0" y="269" text-anchor="middle" font-size="13" fill="#d9f3ee">RAG</text></g>
+<g class="in" style="animation-delay:0.95s"><rect x="211" y="250" width="159" height="28" rx="14" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="290.5" y="269" text-anchor="middle" font-size="13" fill="#d9f3ee">Model optimization</text></g>
+<g class="in" style="animation-delay:1.05s"><rect x="36" y="288" width="137" height="28" rx="14" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="104.5" y="307" text-anchor="middle" font-size="13" fill="#d9f3ee">Computer vision</text></g>
+<g class="in" style="animation-delay:1.15s"><rect x="183" y="288" width="48" height="28" rx="14" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="207.0" y="307" text-anchor="middle" font-size="13" fill="#d9f3ee">OCR</text></g>
+</svg>

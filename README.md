@@ -12,23 +12,12 @@
 
 ---
 
-## `whoami`
+## 👤 About
 
 <table>
 <tr>
 <td valign="middle">
-
-```python
-class Tha:
-    studying   = "B.Sc. AI Technology, KMITL (Year 3)"
-    interests  = ["LLM systems", "RAG",
-                  "model optimization",
-                  "computer vision", "OCR"]
-    looking_for = "an internship to learn from a team"
-    languages  = {"Thai": "native",
-                  "English": "conversational"}
-```
-
+  <img src="intro-card.svg" alt="Thanakrit Samoena - AI/ML/LLM builder, Year 3, KMITL" width="480">
 </td>
 <td align="center" width="340">
   <picture>
