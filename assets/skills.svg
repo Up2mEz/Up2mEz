@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="288" viewBox="0 0 900 288" role="img" aria-label="Technical skills">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2027"/><stop offset=".55" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5FD3BC"/><stop offset="1" stop-color="#7cc7ff"/></linearGradient>
+<filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="38"/></filter>
+<clipPath id="clip"><rect width="900" height="288" rx="22"/></clipPath>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity=".09"/></pattern>
+</defs>
+<style>
+text{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+.in{opacity:0;transform:translateY(8px);animation:in .7s ease-out forwards}
+@keyframes in{to{opacity:1;transform:none}}
+.glow{animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:.9}}
+.cyc{opacity:0;animation:cyc 12s ease-in-out infinite}
+@keyframes cyc{0%{opacity:0}5%{opacity:1}30%{opacity:1}35%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.in{animation:none;opacity:1;transform:none}.glow{animation:none}.cyc{animation:none}.cyc.first{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="900" height="288" fill="url(#bg)"/>
+<rect width="900" height="288" fill="url(#dots)"/>
+<circle class="glow" cx="840" cy="20" r="110" fill="#5FD3BC" opacity=".6" filter="url(#blur)"/>
+<circle class="glow" cx="40" cy="288" r="100" fill="#7cc7ff" opacity=".4" filter="url(#blur)"/>
+</g>
+<rect x=".5" y=".5" width="899" height="287" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+<g class="in" style="animation-delay:0.10s"><text x="32" y="47" class="mono" font-size="12" letter-spacing="2.5" fill="#5FD3BC">LLM SYSTEMS</text></g>
+<g class="in" style="animation-delay:0.10s"><rect x="190" y="28" width="48" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="214.0" y="47" text-anchor="middle" font-size="13" fill="#d9f3ee">RAG</text></g>
+<g class="in" style="animation-delay:0.16s"><rect x="248" y="28" width="92" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="294.0" y="47" text-anchor="middle" font-size="13" fill="#d9f3ee">LangGraph</text></g>
+<g class="in" style="animation-delay:0.22s"><rect x="350" y="28" width="55" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="377.5" y="47" text-anchor="middle" font-size="13" fill="#d9f3ee">vLLM</text></g>
+<g class="in" style="animation-delay:0.28s"><rect x="415" y="28" width="114" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="472.0" y="47" text-anchor="middle" font-size="13" fill="#d9f3ee">Quantization</text></g>
+<g class="in" style="animation-delay:0.34s"><rect x="539" y="28" width="174" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="626.0" y="47" text-anchor="middle" font-size="13" fill="#d9f3ee">Retrieval evaluation</text></g>
+<g class="in" style="animation-delay:0.40s"><text x="32" y="109" class="mono" font-size="12" letter-spacing="2.5" fill="#5FD3BC">ML</text></g>
+<g class="in" style="animation-delay:0.40s"><rect x="190" y="90" width="77" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="228.5" y="109" text-anchor="middle" font-size="13" fill="#d9f3ee">PyTorch</text></g>
+<g class="in" style="animation-delay:0.46s"><rect x="277" y="90" width="100" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="327.0" y="109" text-anchor="middle" font-size="13" fill="#d9f3ee">TensorFlow</text></g>
+<g class="in" style="animation-delay:0.52s"><rect x="387" y="90" width="114" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="444.0" y="109" text-anchor="middle" font-size="13" fill="#d9f3ee">scikit-learn</text></g>
+<g class="in" style="animation-delay:0.58s"><rect x="511" y="90" width="159" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="590.5" y="109" text-anchor="middle" font-size="13" fill="#d9f3ee">Model optimization</text></g>
+<g class="in" style="animation-delay:0.64s"><rect x="680" y="90" width="189" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="774.5" y="109" text-anchor="middle" font-size="13" fill="#d9f3ee">Knowledge distillation</text></g>
+<g class="in" style="animation-delay:0.70s"><text x="32" y="171" class="mono" font-size="12" letter-spacing="2.5" fill="#5FD3BC">CV · NLP</text></g>
+<g class="in" style="animation-delay:0.70s"><rect x="190" y="152" width="70" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="225.0" y="171" text-anchor="middle" font-size="13" fill="#d9f3ee">OpenCV</text></g>
+<g class="in" style="animation-delay:0.76s"><rect x="270" y="152" width="55" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="297.5" y="171" text-anchor="middle" font-size="13" fill="#d9f3ee">YOLO</text></g>
+<g class="in" style="animation-delay:0.82s"><rect x="335" y="152" width="48" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="359.0" y="171" text-anchor="middle" font-size="13" fill="#d9f3ee">OCR</text></g>
+<g class="in" style="animation-delay:0.88s"><rect x="393" y="152" width="63" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="424.5" y="171" text-anchor="middle" font-size="13" fill="#d9f3ee">spaCy</text></g>
+<g class="in" style="animation-delay:0.94s"><rect x="466" y="152" width="55" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="493.5" y="171" text-anchor="middle" font-size="13" fill="#d9f3ee">NLTK</text></g>
+<g class="in" style="animation-delay:1.00s"><text x="32" y="233" class="mono" font-size="12" letter-spacing="2.5" fill="#5FD3BC">DEVELOPMENT</text></g>
+<g class="in" style="animation-delay:1.00s"><rect x="190" y="214" width="70" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="225.0" y="233" text-anchor="middle" font-size="13" fill="#d9f3ee">Python</text></g>
+<g class="in" style="animation-delay:1.06s"><rect x="270" y="214" width="48" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="294.0" y="233" text-anchor="middle" font-size="13" fill="#d9f3ee">C++</text></g>
+<g class="in" style="animation-delay:1.12s"><rect x="328" y="214" width="77" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="366.5" y="233" text-anchor="middle" font-size="13" fill="#d9f3ee">FastAPI</text></g>
+<g class="in" style="animation-delay:1.18s"><rect x="415" y="214" width="92" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="461.0" y="233" text-anchor="middle" font-size="13" fill="#d9f3ee">Streamlit</text></g>
+<g class="in" style="animation-delay:1.24s"><rect x="517" y="214" width="48" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="541.0" y="233" text-anchor="middle" font-size="13" fill="#d9f3ee">Git</text></g>
+<g class="in" style="animation-delay:1.30s"><rect x="575" y="214" width="77" height="28" rx="14.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="613.5" y="233" text-anchor="middle" font-size="13" fill="#d9f3ee">Jupyter</text></g>
+</svg>

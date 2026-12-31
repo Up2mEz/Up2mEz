@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="160" viewBox="0 0 430 160" role="img" aria-label="Thai-call-center-ASR">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2027"/><stop offset=".55" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5FD3BC"/><stop offset="1" stop-color="#7cc7ff"/></linearGradient>
+<filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="38"/></filter>
+<clipPath id="clip"><rect width="430" height="160" rx="18"/></clipPath>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity=".09"/></pattern>
+</defs>
+<style>
+text{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+.in{opacity:0;transform:translateY(8px);animation:in .7s ease-out forwards}
+@keyframes in{to{opacity:1;transform:none}}
+.glow{animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:.9}}
+.cyc{opacity:0;animation:cyc 12s ease-in-out infinite}
+@keyframes cyc{0%{opacity:0}5%{opacity:1}30%{opacity:1}35%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.in{animation:none;opacity:1;transform:none}.glow{animation:none}.cyc{animation:none}.cyc.first{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="430" height="160" fill="url(#bg)"/>
+<rect width="430" height="160" fill="url(#dots)"/>
+<circle class="glow" cx="370" cy="20" r="110" fill="#5FD3BC" opacity=".6" filter="url(#blur)"/>
+<circle class="glow" cx="40" cy="160" r="100" fill="#7cc7ff" opacity=".4" filter="url(#blur)"/>
+</g>
+<rect x=".5" y=".5" width="429" height="159" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+<g class="in" style="animation-delay:.05s"><text x="26" y="38" class="mono" font-size="11" letter-spacing="2" fill="#5FD3BC">REPO</text><text x="404" y="38" text-anchor="end" font-size="14" fill="#5FD3BC">↗</text></g>
+<g class="in" style="animation-delay:.15s"><text x="26" y="66" font-size="21" font-weight="700" fill="url(#acc)">Thai-call-center-ASR</text></g>
+<g class="in" style="animation-delay:.25s"><text x="26" y="90" font-size="13.5" fill="#c9d6dc">Thai call-center speech recognition pipeline.</text></g>
+<g class="in" style="animation-delay:0.35s"><rect x="26" y="122" width="69" height="24" rx="12.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="60.5" y="138" text-anchor="middle" font-size="11" fill="#d9f3ee">Jupyter</text></g>
+<g class="in" style="animation-delay:0.43s"><rect x="103" y="122" width="44" height="24" rx="12.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="125.0" y="138" text-anchor="middle" font-size="11" fill="#d9f3ee">ASR</text></g>
+<g class="in" style="animation-delay:0.51s"><rect x="155" y="122" width="44" height="24" rx="12.0" fill="#ffffff" fill-opacity=".08" stroke="#5FD3BC" stroke-opacity=".55"/><text x="177.0" y="138" text-anchor="middle" font-size="11" fill="#d9f3ee">NLP</text></g>
+</svg>

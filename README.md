@@ -1,23 +1,19 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f2027,50:203a43,100:2c5364&text=Thanakrit%20Samoena&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=AI%20%2F%20ML%20student%20%C2%B7%20KMITL&descAlignY=58&descSize=18" alt="header" width="100%">
+<p align="center">
+  <img src="assets/header.svg" alt="Thanakrit Samoena - AI / ML / LLM builder" width="100%">
+</p>
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1200&color=5FD3BC&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Tha+%F0%9F%91%8B;LLM+systems+%C2%B7+RAG+%C2%B7+model+serving;Computer+vision+%C2%B7+OCR+%C2%B7+edge+AI;Always+learning+by+building)](https://github.com/Up2mEz)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-beta-mauve-29.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thanakrit-samoena)
-![Profile views](https://komarev.com/ghpvc/?username=Up2mEz&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS)
-
-</div>
-
----
+<p align="center">
+  <a href="https://portfolio-beta-mauve-29.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/thanakrit-samoena"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44"></a>
+</p>
 
 ## 👤 About
 
 <table>
 <tr>
 <td valign="middle">
-  <img src="intro-card.svg" alt="Thanakrit Samoena - AI/ML/LLM builder, Year 3, KMITL" width="480">
+  <img src="assets/intro-card.svg" alt="Thanakrit Samoena - AI/ML/LLM builder, Year 3, KMITL" width="480">
 </td>
 <td align="center" width="340">
   <picture>
@@ -33,54 +29,22 @@
 
 ## 🛠 Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,sklearn,opencv,fastapi,git,vscode,linux&perline=10" alt="skills">
-</p>
-
-| Area | Tools |
-|---|---|
-| **LLM systems** | RAG, LangGraph, vLLM, quantization, retrieval evaluation |
-| **ML / CV / NLP** | knowledge distillation, YOLO, OCR, spaCy, NLTK |
-| **Development** | FastAPI, Streamlit, Git, Jupyter Notebook |
+<img src="assets/skills.svg" alt="Technical skills" width="100%">
 
 ## 📌 Selected projects
 
 <table>
   <tr>
-    <td width="50%">
-      <b><a href="https://github.com/Up2mEz/Mango-Optimization">Mango-Optimization</a></b><br>
-      Team project on LLM serving under hardware and memory limits.<br>
-      <sub><code>Python</code> · <code>vLLM</code> · <code>quantization</code></sub>
-    </td>
-    <td width="50%">
-      <b><a href="https://github.com/Up2mEz/thai-prune">thai-prune</a></b><br>
-      Team research on Thai OCR / VLM.<br>
-      <sub><code>Python</code> · <code>OCR</code> · <code>evaluation</code></sub>
-    </td>
+    <td><a href="https://github.com/Up2mEz/Mango-Optimization"><img src="assets/proj-mango-optimization.svg" alt="Mango-Optimization" width="430"></a></td>
+    <td><a href="https://github.com/Up2mEz/thai-prune"><img src="assets/proj-thai-prune.svg" alt="thai-prune" width="430"></a></td>
   </tr>
   <tr>
-    <td>
-      <b><a href="https://github.com/Up2mEz/Thai-call-center-ASR">Thai-call-center-ASR</a></b><br>
-      Thai call-center speech recognition pipeline.<br>
-      <sub><code>Jupyter</code> · <code>ASR</code> · <code>NLP</code></sub>
-    </td>
-    <td>
-      <b><a href="https://github.com/Up2mEz/NLP">NLP</a></b><br>
-      Steam review sentiment analysis with TF-IDF, BiLSTM, topic modeling and NER.<br>
-      <sub><code>Jupyter</code> · <code>TensorFlow</code> · <code>spaCy</code></sub>
-    </td>
+    <td><a href="https://github.com/Up2mEz/Thai-call-center-ASR"><img src="assets/proj-thai-call-center-asr.svg" alt="Thai-call-center-ASR" width="430"></a></td>
+    <td><a href="https://github.com/Up2mEz/NLP"><img src="assets/proj-nlp.svg" alt="NLP" width="430"></a></td>
   </tr>
   <tr>
-    <td>
-      <b><a href="https://github.com/Up2mEz/ComVision">ComVision</a></b><br>
-      Car parking guidance with YOLO, FastAPI and Streamlit.<br>
-      <sub><code>Python</code> · <code>OpenCV</code> · <code>FastAPI</code></sub>
-    </td>
-    <td>
-      <b><a href="https://github.com/Up2mEz/portfolio">portfolio</a></b><br>
-      My portfolio website.<br>
-      <sub><code>Next.js</code> · <code>TypeScript</code></sub>
-    </td>
+    <td><a href="https://github.com/Up2mEz/ComVision"><img src="assets/proj-comvision.svg" alt="ComVision" width="430"></a></td>
+    <td><a href="https://github.com/Up2mEz/portfolio"><img src="assets/proj-portfolio.svg" alt="portfolio" width="430"></a></td>
   </tr>
 </table>
 
@@ -95,4 +59,4 @@
 6. 🎉 Merged PR [#11](https://github.com/Up2mEz/portfolio/pull/11) in [Up2mEz/portfolio](https://github.com/Up2mEz/portfolio)
 <!--END_SECTION:activity-->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2c5364,100:0f2027&section=footer" alt="footer" width="100%">
+<img src="assets/footer.svg" alt="Thanks for stopping by" width="100%">
