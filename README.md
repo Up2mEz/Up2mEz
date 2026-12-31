@@ -31,10 +31,7 @@ class Tha:
 
 </td>
 <td align="center" width="340">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="portrait-dark.svg">
-    <img alt="dithered portrait" src="portrait-light.svg" width="300">
-  </picture>
+  <img src="profile.jpg" alt="Thanakrit" width="280">
 </td>
 </tr>
 </table>
@@ -94,13 +91,6 @@ class Tha:
     </td>
   </tr>
 </table>
-
-## 🐍 Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Up2mEz/Up2mEz/output/github-snake-dark.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/Up2mEz/Up2mEz/output/github-snake.svg" width="100%">
-</picture>
 
 ## ⚡ Recent activity
 
